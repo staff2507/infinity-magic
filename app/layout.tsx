@@ -1,6 +1,7 @@
 import './globals.css'
 import type { Metadata } from 'next'
 import Header from './components/Header'
+import BrandJsonLd from './components/BrandJsonLd'
 
 export const metadata: Metadata = {
   title: 'Magician Herald',
@@ -16,6 +17,8 @@ export default function RootLayout({
     <html lang="ru" className="scroll-smooth">
       <body className="bg-[#050505] antialiased selection:bg-zinc-800 selection:text-white">
 
+        <BrandJsonLd />
+
         <Header />
 
         <main className="pt-32 min-h-screen">
@@ -23,7 +26,7 @@ export default function RootLayout({
         </main>
 
         <div className="max-w-4xl mx-auto px-6 py-10">
-          <p className="text-[10px] md:text-[11px] text-zinc-600 uppercase tracking-[0.2em] text-center leading-relaxed opacity-70">
+          <p className="text-xs text-zinc-600 uppercase tracking-[0.2em] text-center leading-relaxed opacity-70">
             * Все результаты индивидуальны и зависят от специфики каждого человека
           </p>
         </div>

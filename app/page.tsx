@@ -1,5 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import FaqSection from './components/FaqSection'
+import FirstStepSection from './components/FirstStepSection'
 
 export default function HomePage() {
   return (
@@ -162,6 +164,9 @@ export default function HomePage() {
         </div>
       </section>
 
+      <FaqSection />
+      <FirstStepSection />
+      
       <section className="py-16 sm:py-24 border-t border-zinc-900 bg-gradient-to-b from-[#050505] to-[#080303]">
         <div className="max-w-4xl mx-auto space-y-12 sm:space-y-16 px-4 sm:px-6">
           <div className="text-center">
